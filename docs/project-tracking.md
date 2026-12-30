@@ -95,7 +95,7 @@ Key data types include:
 *Determine what kind of information is encoded by mismatch responses across different experimental paradigms.*
 
 **👥 Contributors:**  
-*Seeking contributors*
+@yisuanwang (*seeking additional contributors*)
 
 **📝 Description:**  
 This project addresses the first main question in our analysis plan: "What kind of information is encoded by mismatch responses?" We will analyze how neurons represent prediction errors by distinguishing between:
@@ -120,6 +120,10 @@ This project addresses the first main question in our analysis plan: "What kind 
 - Peri-stimulus time histograms for Neuropixels data
 - Tuning curve analysis with parametric models
 - Bootstrap resampling for statistical validation
+
+**Progress:**
+- ✅ Cross-modality mismatch-encoding analysis and shared decoding utilities implemented with PyNWB unit tests in `code/analysis/mismatch_encoding.py`
+- 🔄 Ready to run across released Neuropixels, Mesoscope, and SLAP2 sessions
 
 ### Project 4: Categories of Neural Predictions
 
