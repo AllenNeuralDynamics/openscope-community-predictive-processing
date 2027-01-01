@@ -13,6 +13,10 @@ on:
     branches:
       - main
 
+concurrency:
+  group: gh-pages
+  cancel-in-progress: true
+
 jobs:
   deploy:
     runs-on: ubuntu-24.04
